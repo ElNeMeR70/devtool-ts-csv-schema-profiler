@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-csv-schema-profiler",
+  "version": "1.0.0",
+  "description": "Fast CSV Type Inference & Null/Quantile Profiler",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-csv-schema-profiler": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-csv-schema-profiler"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
